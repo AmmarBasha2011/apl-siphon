@@ -1,0 +1,18 @@
+{
+  "name": "siphon",
+  "version": "1.0.0",
+  "title": "مكتبة siphon للغة APL",
+  "description": "بيانات THREDDS. كلمات عربية للغة APL تلف حزمة siphon.",
+  "entry": "siphon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "siphon"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "siphon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-siphon"
+}
